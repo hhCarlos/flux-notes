@@ -1,0 +1,52 @@
+.modal-base {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 2.4rem;
+
+  background-color: rgb(15 23 42 / 0.45);
+}
+
+.modal-base__panel {
+  width: min(100%, 52rem);
+
+  background-color: var(--color-surface);
+  border: 0.1rem solid var(--color-border);
+  border-radius: 1.6rem;
+  box-shadow: var(--shadow-medium);
+
+  overflow: hidden;
+}
+
+.modal-base__header {
+  padding: 2rem 2.4rem;
+  border-bottom: 0.1rem solid var(--color-border);
+}
+
+.modal-base__title {
+  color: var(--color-text);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.modal-base__body {
+  padding: 2.4rem;
+}
+
+.modal-base__actions {
+  padding: 1.6rem 2.4rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1.2rem;
+
+  background-color: var(--color-surface-muted);
+  border-top: 0.1rem solid var(--color-border);
+}

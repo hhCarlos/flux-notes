@@ -1,0 +1,86 @@
+.healthbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1000;
+
+  min-height: 3.6rem;
+  padding: 0.8rem 1.6rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-border);
+  box-shadow: 0 -8px 24px rgb(15 23 42 / 0.08);
+
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.healthbar__content {
+  width: 100%;
+  max-width: 120rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem;
+}
+
+.healthbar__status {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.healthbar__dot {
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 999px;
+  background: var(--color-text-soft);
+}
+
+.healthbar__message {
+  color: var(--color-text-muted);
+}
+
+.healthbar__label {
+  color: var(--color-text-soft);
+}
+
+/* Estados */
+.healthbar--healthy {
+  border-top-color: var(--color-success);
+}
+
+.healthbar--healthy .healthbar__dot {
+  background: var(--color-success);
+}
+
+.healthbar--unhealthy {
+  border-top-color: var(--color-danger);
+}
+
+.healthbar--unhealthy .healthbar__dot {
+  background: var(--color-danger);
+}
+
+.healthbar--loading {
+  border-top-color: var(--color-warning);
+}
+
+.healthbar--loading .healthbar__dot {
+  background: var(--color-warning);
+}
+
+.healthbar--unknown {
+  border-top-color: var(--color-info);
+}
+
+.healthbar--unknown .healthbar__dot {
+  background: var(--color-info);
+}

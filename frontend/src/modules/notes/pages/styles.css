@@ -1,0 +1,122 @@
+.notes-page {
+  width: 100%;
+  max-width: 120rem;
+  margin: 0 auto;
+  padding: 4rem 2.4rem 8rem;
+}
+
+.note-cards-states {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 0;
+}
+
+.note-cards-states__state {
+  width: 57rem;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(26rem, 1fr));
+  gap: 1.6rem;
+}
+
+.notes-grid__empty-message {
+  justify-items: center;
+  align-items: center;
+  display: flex;
+}
+
+.notes-grid__empty-message p {
+  font-size: 1.4rem;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.note-card {
+  min-height: 18rem;
+  padding: 2rem;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2rem;
+
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1.6rem;
+  box-shadow: var(--shadow-soft);
+
+  cursor: pointer;
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    background-color 180ms ease;
+}
+
+.note-card:hover {
+  transform: translateY(-0.4rem);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-medium);
+}
+
+.note-card:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
+}
+
+.note-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.note-card__title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.note-card__description {
+  font-size: 1.4rem;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.note-card__footer {
+  padding-top: 1.6rem;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 1.2rem;
+
+  border-top: 1px solid var(--color-border);
+
+  font-size: 1.2rem;
+  color: var(--color-text-soft);
+}
+
+@media (max-width: 640px) {
+  .notes-page {
+    padding: 2.4rem 1.6rem 7rem;
+  }
+
+  .notes-page__title {
+    font-size: 2.6rem;
+  }
+
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .note-card {
+    min-height: 16rem;
+  }
+}

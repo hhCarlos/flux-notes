@@ -1,0 +1,38 @@
+services:
+  frontend:
+    build:
+      context: ./frontend
+    container_name: flux-notes-frontend
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+
+  backend:
+    build:
+      context: ./backend
+    container_name: flux-notes-backend
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./backend:/app
+    depends_on:
+      - db
+
+  db:
+    image: postgres:17-alpine
+    container_name: flux-notes-db
+    environment:
+      POSTGRES_USER: flux_user
+      POSTGRES_PASSWORD: flux_pass
+      POSTGRES_DB: flux_notes
+    ports:
+      - "5432:5432"
+    volumes:
+      - flux-notes-postgres:/var/lib/postgresql/data
+
+volumes:
+  flux-notes-postgres:
