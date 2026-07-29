@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthPage } from "../../components/AuthPage/AuthPage";
+import { AuthLinks } from "../../components/AuthLinks/AuthLinks";
 
 export function ForgotPassword() {
   return (
@@ -10,14 +11,7 @@ export function ForgotPassword() {
         Recupera la contrseña si la has perdido.
       " 
       informationAction={
-        <>
-          <Link to="/login">
-            Inicia sesion
-          </Link>
-          <Link to="/register">
-            ¿Aun no tienes cuenta? Registrate
-          </Link>
-        </>
+        <AuthLinks currentPage="forgot-password" />
       }      
     >
       <form className="auth-form">

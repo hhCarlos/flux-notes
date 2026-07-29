@@ -1,24 +1,18 @@
 import { Link } from "react-router-dom";
 import { AuthPage } from "../../components/AuthPage/AuthPage";
+import { AuthLinks } from "../../components/AuthLinks/AuthLinks";
 
 export function Register() {
   return (
     <AuthPage
-      title="Registrate" 
-      informationTitle="Flux Notes" 
+      title="Registro" 
+      informationTitle="Bienvenido a Flux Notes" 
       informationDescription="
-        Registrate en la aplicacion.
+        Registra tu cuenta para comenzar a almacenar, editar y consultar tus notas dentro de una plataforma segura y preparada para crecer..
       " 
       informationAction={
-        <>
-         <Link to="/forgot-password">
-            ¿Has olvidado tu contraseña?
-          </Link>
-          <Link to="/login">
-            Ta tienes cuenta. Inicia sesion
-          </Link>
-        </>
-      }      
+        <AuthLinks currentPage="register" />
+      }
     >
       <form className="auth-form">
         <input type="text" className="" />

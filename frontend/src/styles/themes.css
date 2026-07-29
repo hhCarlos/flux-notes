@@ -1,0 +1,48 @@
+/* src/styles/themes.css */
+
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+
+  --color-background: hsl(0 0% 98%);
+  --color-surface: hsl(0 0% 100%);
+  --color-surface-secondary: hsl(210 20% 96%);
+
+  --color-text: hsl(220 20% 15%);
+  --color-text-muted: hsl(220 10% 42%);
+
+  --color-primary: hsl(205 85% 45%);
+  --color-primary-hover: hsl(205 85% 38%);
+  --color-on-primary: hsl(0 0% 100%);
+
+  --color-border: hsl(220 15% 82%);
+  --color-focus: hsl(205 90% 45%);
+
+  --color-danger: hsl(0 72% 48%);
+  --color-success: hsl(145 65% 35%);
+
+  --shadow-card: 0 1rem 3rem hsl(220 25% 15% / 0.1);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-background: hsl(220 18% 10%);
+  --color-surface: hsl(220 16% 14%);
+  --color-surface-secondary: hsl(220 14% 19%);
+
+  --color-text: hsl(210 20% 94%);
+  --color-text-muted: hsl(215 12% 68%);
+
+  --color-primary: hsl(195 75% 58%);
+  --color-primary-hover: hsl(195 80% 65%);
+  --color-on-primary: hsl(220 20% 10%);
+
+  --color-border: hsl(220 12% 28%);
+  --color-focus: hsl(195 85% 62%);
+
+  --color-danger: hsl(0 75% 65%);
+  --color-success: hsl(145 55% 56%);
+
+  --shadow-card: 0 1rem 3rem hsl(0 0% 0% / 0.35);
+}
