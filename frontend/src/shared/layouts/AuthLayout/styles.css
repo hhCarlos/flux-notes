@@ -1,0 +1,29 @@
+.auth-layout {
+  height: 100vh;
+}
+
+.auth-layout__header {
+  border-bottom: solid 3px black;
+  width: 100vw;
+  padding: 1.8rem;
+}
+
+.auth-layout__brand {
+  font-size: 3rem;
+}
+
+.auth-layout__main {
+  width: 90%;
+  margin: 4rem auto;
+  display: flex;
+}
+
+@media (min-width: 768px) {
+  .auth-layout__main {
+    width: 72rem;
+  }
+}
+
+@media (min-width: 1028px) {
+
+}

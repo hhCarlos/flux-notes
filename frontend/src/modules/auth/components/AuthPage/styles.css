@@ -1,0 +1,55 @@
+.auth-page {
+  border: solid 2px black;
+  box-shadow: 0 2px 2px 1px rgba(0,0,0,.4);
+  display: flex;
+  flex-flow: column wrap;
+  padding: 1rem;
+  border-radius: 1rem;
+}
+
+.auth-page__main {
+  flex: 4;
+  order: 1;
+}
+
+.auth-page__aside {
+  margin: 1rem 0;
+  flex: 6;
+  display: flex;
+  flex-flow: column wrap;
+  gap: 1.4rem;
+}
+
+.aside__title {
+  font-size: 2.2rem;
+  text-align: center;
+}
+
+.aside__description {
+  text-align: center;
+  font-size: 1.8rem;
+}
+
+.aside__action {
+  font-size: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+@media (min-width: 768px) {
+  .auth-page {
+    flex-flow: row wrap;
+  }
+
+  .auth-page__main {
+    flex: 4;
+    order: 0;
+  }
+}
+
+@media (min-width: 1028px) {
+  
+}
