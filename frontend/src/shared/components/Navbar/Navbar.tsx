@@ -8,16 +8,28 @@ export default function Navbar() {
 
       <nav className="navbar__nav">
         <NavLink 
-          to="/home" 
-          className={({ isActive }) => isActive ? "navbar__nav-link navbar__nav-link--active" : "navbar__nav-link"}
-        >
-          Home
-        </NavLink>
-        <NavLink 
           to="/notes" 
           className={({ isActive }) => isActive ? "navbar__nav-link navbar__nav-link--active" : "navbar__nav-link"}
         >
           Notes
+        </NavLink>
+        <NavLink 
+          to="/" 
+          className={({ isActive }) => isActive ? "navbar__nav-link navbar__nav-link--active" : "navbar__nav-link"}
+        >
+          Favoritos
+        </NavLink>
+        <NavLink 
+          to="/" 
+          className={({ isActive }) => isActive ? "navbar__nav-link navbar__nav-link--active" : "navbar__nav-link"}
+        >
+          Grupos
+        </NavLink>
+        <NavLink 
+          to="/" 
+          className={({ isActive }) => isActive ? "navbar__nav-link navbar__nav-link--active" : "navbar__nav-link"}
+        >
+          Mi Perfil
         </NavLink>
       </nav>
     </header>

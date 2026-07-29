@@ -26,8 +26,8 @@ function App() {
       </Route>
 
       <Route element={<MainLayout />}>
-        <Route path='/home' element={<h1>Home</h1>} />
         <Route path='/notes' element={<Notes />} />
+        <Route path='/home' element={<h1>Home</h1>} />
       </Route>
 
       <Route 
